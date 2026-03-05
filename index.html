@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StackLayer · Workflow Dashboard</title>
+    <!-- Font Awesome for clean icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Font for a modern, readable typeface -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styl.css">
+    <link rel="script" href="./script.js">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- header -->
+        <div class="header">
+            <span class="logo">StackLayer</span>
+            <div class="user">
+                <i class="fas fa-user-circle"></i>
+                <span>Sarah (Developer)</span>
+                <div class="avatar">S</div>
+            </div>
+        </div>
+
+        <!-- title -->
+        <div class="title-section">
+            <h1>Your Developer Workflow</h1>
+            <p>Tools mapped to the 5 stages of digital work.</p>
+        </div>
+
+        <!-- main grid: 5 cards + AI assistant -->
+        <div class="workflow-grid" id="workflowGrid">
+            <!-- 1. Ideation -->
+            <div class="card" id="card-ideation">
+                <div class="card-header">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>IDEATION</h3>
+                </div>
+                <div class="task-pills">
+                    <span class="pill">Brainstorming</span>
+                    <span class="pill">User Stories</span>
+                    <span class="pill">Mind Maps</span>
+                </div>
+                <div class="tool-count"><i class="far fa-toolbox"></i> 18 tools</div>
+                <div class="btn-explore">Explore <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <!-- 2. Creation (hover trigger) -->
+            <div class="card" id="card-creation">
+                <div class="card-header">
+                    <i class="fas fa-pencil-alt"></i>
+                    <h3>CREATION</h3>
+                </div>
+                <div class="task-pills">
+                    <span class="pill">Code Gen</span>
+                    <span class="pill">Debugging</span>
+                    <span class="pill">Documentation</span>
+                </div>
+                <div class="tool-count"><i class="far fa-toolbox"></i> 42 tools</div>
+                <div class="btn-explore">Explore <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <!-- 3. Optimization -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-gauge-high"></i>
+                    <h3>OPTIMIZATION</h3>
+                </div>
+                <div class="task-pills">
+                    <span class="pill">Performance</span>
+                    <span class="pill">Refactoring</span>
+                    <span class="pill">Code Review</span>
+                </div>
+                <div class="tool-count"><i class="far fa-toolbox"></i> 27 tools</div>
+                <div class="btn-explore">Explore <i 'class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <!-- 4. Distribution -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-rocket"></i>
+                    <h3>DISTRIBUTION</h3>
+                </div>
+                <div class="task-pills">
+                    <span class="pill">Deployment</span>
+                    <span class="pill">CI/CD</span>
+                    <span class="pill">API Publishing</span>
+                </div>
+                <div class="tool-count"><i class="far fa-toolbox"></i> 15 tools</div>
+                <div class="btn-explore">Explore <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <!-- 5. Analysis -->
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>ANALYSIS</h3>
+                </div>
+                <div class="task-pills">
+                    <span class="pill">Log Analysis</span>
+                    <span class="pill">Error Tracking</span>
+                    <span class="pill">User Feedback</span>
+                </div>
+                <div class="tool-count"><i class="far fa-toolbox"></i> 22 tools</div>
+                <div class="btn-explore">Explore <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <!-- 6. AI ASSISTANT -->
+            <div class="card ai-card">
+                <div class="ai-label">
+                    <i class="fas fa-robot"></i> AI ASSISTANT
+                </div>
+                <div class="ai-input-group">
+                    <input type="text" placeholder="&quot;I need to fix a memory leak...&quot;" value="I need to fix a memory leak...">
+                    <button><i class="fas fa-paper-plane"></i> Ask</button>
+                </div>
+                <div style="margin-top: 1rem; font-size: 0.8rem; color: #b2a9ff;">
+                    <i class="far fa-clock"></i> 2-min discovery
+                </div>
+            </div>
+        </div>
+
+        <!-- hover panel (visible when hovering over CREATION card) -->
+        <div class="hover-panel" id="hoverPanel">
+            <div class="panel-content">
+                <h4><i class="fas fa-magic" style="color:#ffb347;"></i> POPULAR IN CREATION</h4>
+                <ul>
+                    <li>Code Generation <span>24 tools</span> <i class="fas fa-chevron-right"></i></li>
+                    <li>Debugging <span>12 tools</span> <i class="fas fa-chevron-right"></i></li>
+                    <li>Documentation Writing <span>8 tools</span> <i class="fas fa-chevron-right"></i></li>
+                    <li>Refactoring <span>6 tools</span> <i class="fas fa-chevron-right"></i></li>
+                </ul>
+                <div style="text-align: center;">
+                    <span class="btn-goto"><i class="fas fa-arrow-right"></i> Go to Code Generation</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <div class="footer-note">
+            ⚡ Slack-Layer 2026.
+        </div>
+    </div>
+
+    
+</body>
+</html>
